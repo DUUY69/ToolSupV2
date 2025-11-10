@@ -1,0 +1,34 @@
+# Cache
+.cache/
+*.cache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Output files
+Folder_CSV/*.csv
+Folder_Excel/*.xlsx
+Folder_CSV/response_log.txt
+
+# Keep folder structure
+!Folder_CSV/.gitkeep
+!Folder_Excel/.gitkeep
+!Folder_MD/.gitkeep
+

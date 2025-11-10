@@ -1,0 +1,12 @@
+openai
+langchain
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langchain-ollama
+pandas
+openpyxl
+requests
+pymupdf
+beautifulsoup4
+
